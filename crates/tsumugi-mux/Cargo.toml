@@ -27,4 +27,4 @@ ito-notify = { git = "https://github.com/uchmk/ito", rev = "c77aba9672dc274be387
 ito-common = { git = "https://github.com/uchmk/ito", rev = "c77aba9672dc274be387c55227e49695b9fc55b3" }
 
 [target."cfg(windows)".dependencies]
-windows = { version = "0.62", features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Authorization", "Win32_Storage_FileSystem", "Win32_System_IO", "Win32_System_Pipes", "Win32_System_Threading"] }
+windows = { version = "0.101", features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Authorization", "Win32_Storage_FileSystem", "Win32_System_IO", "Win32_System_Pipes", "Win32_System_Threading"] }
