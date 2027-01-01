@@ -74,16 +74,16 @@ toml = "1.1"
 serde = { version = "1", features = ["derive"] }
 # The window's material: Mica / Acrylic on Windows 11, vibrancy on macOS
 # (QUESTIONS.md Q9). Pure Rust over windows-sys and objc2.
-window-vibrancy = "0.8"
+window-vibrancy = "0.9"
 # The clipboard's text (and the X11 primary selection). A pasted screenshot
 # is read and encoded by ito-image, below.
 arboard = { version = "3.6", default-features = false, features = ["image-data"] }
 image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
-global-hotkey = "0.8"
+global-hotkey = "0.11"
 ito-image = { git = "https://github.com/uchmk/ito", rev = "c77aba9672dc274be387c55227e49695b9fc55b3" }
 
 [target."cfg(windows)".dependencies]
-windows ={ version = "0.62", features = [
+windows ={ version = "0.101", features = [
     "Data_Xml_Dom",
     "Foundation",
     "UI_Notifications",
